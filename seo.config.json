@@ -1,0 +1,17 @@
+{
+  "siteUrl": "https://aura.inteligencia-digital.workers.dev",
+  "siteName": "AURA Inteligencia Digital",
+  "pageTitle": "AURA Inteligencia Digital | Tecnología empresarial",
+  "description": "Diseñamos soluciones digitales para empresas: consultoría tecnológica, desarrollo de software, integración de sistemas y productos digitales.",
+  "locale": "es_MX",
+  "language": "es-MX",
+  "slogan": "Beyond Software. Building Solutions.",
+  "organizationDescription": "Compañía de tecnología empresarial que transforma desafíos de negocio en soluciones digitales mediante consultoría, ingeniería de software y desarrollo de productos.",
+  "socialImage": "/public/images/aura-logo.png",
+  "socialImageWidth": 1408,
+  "socialImageHeight": 768,
+  "analytics": {
+    "measurementId": "",
+    "consentModeConfigured": false
+  }
+}

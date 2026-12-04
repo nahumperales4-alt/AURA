@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://aura.inteligencia-digital.workers.dev/sitemap.xml

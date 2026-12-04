@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b0f">
+  <meta name="description" content="Descripción breve del producto o proyecto.">
+  <title>Proyecto | AURA Inteligencia Digital</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+<body>
+  <a class="aura-skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="aura-header">
+    <div class="aura-container aura-nav-wrap">
+      <a class="aura-brand" href="#inicio" aria-label="Nombre del proyecto, inicio">NOMBRE DEL PROYECTO</a>
+      <button class="aura-menu-toggle" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir menú">Menú</button>
+      <nav class="aura-nav" id="navegacion" aria-label="Navegación principal">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#capacidades">Capacidades</a>
+        <a class="aura-button aura-button-primary" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="aura-hero aura-surface-dark" id="inicio">
+      <div class="aura-hero-grid" aria-hidden="true"></div>
+      <div class="aura-container aura-hero-layout">
+        <div>
+          <p class="aura-eyebrow">AURA / INTELIGENCIA DIGITAL</p>
+          <h1>Una idea clara.<br><span>Una solución que evoluciona.</span></h1>
+          <p class="aura-lead">Presenta en una frase el valor que ofrece este proyecto a las personas o empresas que lo necesitan.</p>
+          <div class="aura-actions">
+            <a class="aura-button aura-button-primary" href="#propuesta">Conoce la propuesta <span aria-hidden="true">↘</span></a>
+            <a class="aura-button aura-button-secondary" href="#contacto">Contáctanos <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="aura-section aura-surface-light" id="propuesta">
+      <div class="aura-container">
+        <p class="aura-section-label"><span>01 / PROPUESTA</span><span>NEGOCIO × TECNOLOGÍA</span></p>
+        <div class="aura-section-heading">
+          <h2 class="aura-title">Diseñado para resolver<br><span class="aura-heading-accent">un reto real.</span></h2>
+          <p class="aura-copy">Explica el contexto, el beneficio y el resultado esperado con palabras concretas y directas.</p>
+        </div>
+        <div class="aura-grid" id="capacidades">
+          <article class="aura-card"><span>01</span><h3>Entender</h3><p>Conoce los objetivos y necesidades de cada organización.</p></article>
+          <article class="aura-card"><span>02</span><h3>Construir</h3><p>Diseña una solución integrada y adecuada al contexto.</p></article>
+          <article class="aura-card"><span>03</span><h3>Evolucionar</h3><p>Prepara el producto para crecer con sus usuarios.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="aura-section aura-surface-blue" id="contacto">
+      <div class="aura-container">
+        <p class="aura-section-label"><span>02 / CONTACTO</span><span>EMPECEMOS</span></p>
+        <div class="aura-section-heading">
+          <h2 class="aura-title">Hablemos del siguiente paso.</h2>
+          <a class="aura-button aura-button-dark" href="#contacto">Añade aquí tu acción de contacto <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="aura-footer">
+    <div class="aura-container">
+      <div class="aura-footer-main"><strong>AURA / INTELIGENCIA DIGITAL</strong><nav class="aura-footer-links" aria-label="Enlaces del pie"><a href="#propuesta">Propuesta</a><a href="#capacidades">Capacidades</a><a href="#contacto">Contacto</a></nav></div>
+      <div class="aura-footer-bottom"><span>© <span id="year">2026</span> Nombre del proyecto</span><a href="#inicio">Volver arriba ↑</a></div>
+    </div>
+  </footer>
+<script>
+  const menu = document.querySelector(".aura-menu-toggle");
+  const nav = document.querySelector("#navegacion");
+  menu.addEventListener("click", () => {
+    const open = menu.getAttribute("aria-expanded") !== "true";
+    menu.setAttribute("aria-expanded", String(open));
+    menu.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    nav.classList.toggle("is-open", open);
+  });
+  nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+    menu.setAttribute("aria-expanded", "false");
+    menu.setAttribute("aria-label", "Abrir menú");
+    nav.classList.remove("is-open");
+  }));
+</script>
+</body>
+</html>

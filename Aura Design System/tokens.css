@@ -1,0 +1,55 @@
+/* AURA Design System — visual tokens */
+:root {
+  color-scheme: light;
+
+  /* Brand palette */
+  --aura-color-ink: #080b0f;
+  --aura-color-carbon: #111827;
+  --aura-color-blue: #2457d6;
+  --aura-color-blue-hover: #1745c4;
+  --aura-color-blue-soft: #a6b4c8;
+  --aura-color-paper: #f4f6fa;
+  --aura-color-white: #ffffff;
+  --aura-color-text: #080b0f;
+  --aura-color-muted: #687486;
+  --aura-color-muted-dark: #a6b4c8;
+  --aura-color-line: #d9dfe8;
+  --aura-color-line-dark: rgb(166 180 200 / 20%);
+  --aura-color-focus: #7f9cff;
+
+  /* Type */
+  --aura-font-sans: Inter, Manrope, "Segoe UI", Arial, sans-serif;
+  --aura-text-xs: 0.75rem;
+  --aura-text-sm: 0.875rem;
+  --aura-text-md: 1rem;
+  --aura-text-lg: 1.125rem;
+  --aura-text-xl: 1.375rem;
+  --aura-leading-body: 1.7;
+  --aura-leading-heading: 1.08;
+  --aura-tracking-tight: -0.05em;
+  --aura-tracking-wide: 0.16em;
+
+  /* Layout and spacing */
+  --aura-content-width: 1220px;
+  --aura-reading-width: 68ch;
+  --aura-space-1: 0.25rem;
+  --aura-space-2: 0.5rem;
+  --aura-space-3: 0.75rem;
+  --aura-space-4: 1rem;
+  --aura-space-6: 1.5rem;
+  --aura-space-8: 2rem;
+  --aura-space-12: 3rem;
+  --aura-space-16: 4rem;
+  --aura-space-20: 5rem;
+  --aura-section-space: clamp(4.5rem, 9vw, 7.5rem);
+
+  /* Shape, elevation and motion */
+  --aura-radius-sm: 2px;
+  --aura-radius-md: 6px;
+  --aura-radius-pill: 999px;
+  --aura-shadow-blue: 0 18px 60px rgb(36 87 214 / 16%);
+  --aura-shadow-card: 0 18px 50px rgb(8 11 15 / 8%);
+  --aura-duration-fast: 180ms;
+  --aura-duration-normal: 260ms;
+  --aura-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
